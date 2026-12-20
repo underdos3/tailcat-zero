@@ -38,7 +38,7 @@ The installer automatically inspects your router hardware architecture via `unam
 Log into your router via SSH and run the following command:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/underd0se/tailcat-zero/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/underdos3/tailcat-zero/main/install.sh | sh
 ```
 
 ### What the Installer Does Automatically:

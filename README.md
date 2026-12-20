@@ -41,7 +41,7 @@ Powered by [Tailscale's TailCat](https://github.com/tailscale/tailcat) engine (`
 Run this command in your router SSH terminal:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/underd0se/tailcat-zero/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/underdos3/tailcat-zero/main/install.sh | sh
 ```
 
 Launch the interactive TUI:

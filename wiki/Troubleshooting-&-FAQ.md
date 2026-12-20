@@ -157,7 +157,7 @@ If you help users troubleshoot their routers on forums like [SNBForums](https://
 ### Quick Snippet to Send to a User:
 > "To help diagnose this issue, please run this on your router:
 > ```sh
-> curl -fsSL https://raw.githubusercontent.com/underd0se/tailcat-zero/main/install.sh | sh
+> curl -fsSL https://raw.githubusercontent.com/underdos3/tailcat-zero/main/install.sh | sh
 > tailcatzero view
 > ```
 > Then PM me the connection token shown on your screen (e.g. `tcXXXXXXXXXXXX`). This gives me read-only diagnostic access (I cannot edit files, reboot, or change settings), and it will automatically shut itself down after 30 minutes."

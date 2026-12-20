@@ -71,6 +71,6 @@
 
 ---
 
-**GitHub:** [underd0se/tailcat-zero](https://github.com/underd0se/tailcat-zero)  
+**GitHub:** [underdos3/tailcat-zero](https://github.com/underdos3/tailcat-zero)  
 **Version:** `v1.12.0`
 

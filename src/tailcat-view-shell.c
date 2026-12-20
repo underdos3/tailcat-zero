@@ -1,6 +1,6 @@
 /* =========================================================================================================================
  * TAILCAT ZER0 — Hardened View-Only Diagnostic Shell in C99 (Musl / Static)
- * https://github.com/underd0se/tailcat-zero
+ * https://github.com/underdos3/tailcat-zero
  * ========================================================================================================================= */
 
 #define _POSIX_C_SOURCE 200809L

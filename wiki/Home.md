@@ -56,7 +56,7 @@ Explore the detailed documentation chapters:
 Run the one-line installer directly in your router's SSH terminal:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/underd0se/tailcat-zero/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/underdos3/tailcat-zero/main/install.sh | sh
 ```
 
 Launch the interactive dashboard:

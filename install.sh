@@ -1,13 +1,13 @@
 #!/bin/sh
 # =========================================================================================================================
 # TAILCAT ZER0 Installer for Asuswrt-Merlin
-# https://github.com/underd0se/tailcat-zero
+# https://github.com/underdos3/tailcat-zero
 # =========================================================================================================================
 
 set -eu
 
 VERSION="v1.12.0"
-REPO_RAW_URL="https://raw.githubusercontent.com/underd0se/tailcat-zero/${VERSION}"
+REPO_RAW_URL="https://raw.githubusercontent.com/underdos3/tailcat-zero/${VERSION}"
 
 # ANSI Colors
 C_RESET="\033[0m"
